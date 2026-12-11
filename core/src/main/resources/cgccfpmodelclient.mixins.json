@@ -1,0 +1,11 @@
+{
+  "package": "dev.xcolorful.cgccompat.fpmodel.client.mixin",
+  "minVersion": "0.8",
+  "compatibilityLevel": "JAVA_17",
+  "refmap": "cgccfpmodelclient.refmap.json",
+  "client": [
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
