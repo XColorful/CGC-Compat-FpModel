@@ -4,6 +4,7 @@
   "compatibilityLevel": "JAVA_17",
   "refmap": "cgccfpmodelclient.refmap.json",
   "client": [
+    "firstperson.FirstPersonCompatMixin"
   ],
   "injectors": {
     "defaultRequire": 1
