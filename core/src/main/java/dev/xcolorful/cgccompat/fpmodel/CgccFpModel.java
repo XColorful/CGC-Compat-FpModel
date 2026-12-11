@@ -48,6 +48,14 @@ public class CgccFpModel {
     }
 
     /**
+     * 把当前配置回写到磁盘
+     */
+    public static void saveConfig() {
+        if (configFile == null) return;
+        CgccFPMConfig.save(configFile);
+    }
+
+    /**
      * @return 游戏根目录
      */
     public static Path gameDirectory() {

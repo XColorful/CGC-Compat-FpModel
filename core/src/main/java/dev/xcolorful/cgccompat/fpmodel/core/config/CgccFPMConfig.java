@@ -49,7 +49,7 @@ public final class CgccFPMConfig {
             }
         }
 
-        _write(configFile);
+        save(configFile);
     }
 
     private static void _read(JsonReader reader) throws IOException {
@@ -66,7 +66,7 @@ public final class CgccFPMConfig {
     /**
      * 把配置按固定顺序回写，便于使用者直接编辑。
      */
-    private static void _write(Path configFile) {
+    public static void save(Path configFile) {
         try {
             Path parent = configFile.getParent();
             if (parent != null) Files.createDirectories(parent);
