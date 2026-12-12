@@ -6,6 +6,7 @@ import dev.xcolorful.customgun.core.api.common.McSide;
 import dev.xcolorful.customgun.forge.CustomGunForge;
 import net.minecraftforge.api.distmarker.Dist;
 import net.minecraftforge.fml.common.Mod;
+import net.minecraftforge.fml.loading.FMLPaths;
 
 @Mod(CgccFpModel.MOD_ID)
 public class CgccFpModelForge {
@@ -14,7 +15,8 @@ public class CgccFpModelForge {
         Dist dist = CustomGunForge.getDist();
         McSide mcSide = dist.isClient() ? McSide.CLIENT : McSide.DEDICATED_SERVER;
 
-        CgccFpModel.init();
+        CgccFpModel.init(FMLPaths.GAMEDIR.get(),
+                FMLPaths.CONFIGDIR.get());
 
         if (mcSide == McSide.CLIENT) {
             _CgccFpModelForgeClient.init();
