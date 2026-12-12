@@ -3,7 +3,6 @@ package dev.xcolorful.cgccompat.fpmodel.client.mixin.firstperson;
 import dev.tr7zw.firstperson.LogicHandler;
 import dev.xcolorful.customgun.client.compat.firstperson.FirstPersonCompat;
 import net.minecraft.client.Minecraft;
-import net.minecraft.resources.ResourceLocation;
 import net.minecraft.world.entity.LivingEntity;
 import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.injection.At;
