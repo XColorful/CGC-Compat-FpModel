@@ -9,6 +9,7 @@ dependencies {
     implementation "net.neoforged:neoforge:${neo_version}"
 
     implementation "${customgun_maven}"
+    implementation "${firstperson_maven}"
 }
 
 jar {
