@@ -16,7 +16,7 @@
 ### 前置模组
 
 - 自定义枪械永续
-    - [CurseForge](https://www.curseforge.com/minecraft/mc-mods/custom-gun-continued) | [Modrinth](https://modrinth.com/mod/custom-gun-continued) | [Github Releases](https://github.com/XColorful/Custom-Gun-Continued/releases)
+    - [CurseForge](https://www.curseforge.com/minecraft/mc-mods/custom-gun-continued) | [Modrinth](https://modrinth.com/mod/custom-gun-continued) | [GitHub Releases](https://github.com/XColorful/Custom-Gun-Continued/releases)
 - First-person Model
   - [CurseForge](https://www.curseforge.com/minecraft/mc-mods/first-person-model) | [Modrinth](https://modrinth.com/mod/first-person-model)
 
@@ -38,7 +38,7 @@ This mod is a compatibility mod for [Custom Gun Continued](https://github.com/XC
 ### Prerequisites
 
 - Custom Gun Continued
-    - [CurseForge](https://www.curseforge.com/minecraft/mc-mods/custom-gun-continued) | [Modrinth](https://modrinth.com/mod/custom-gun-continued) | [Github Releases](https://github.com/XColorful/Custom-Gun-Continued/releases)
+    - [CurseForge](https://www.curseforge.com/minecraft/mc-mods/custom-gun-continued) | [Modrinth](https://modrinth.com/mod/custom-gun-continued) | [GitHub Releases](https://github.com/XColorful/Custom-Gun-Continued/releases)
 - First-person Model
   - [CurseForge](https://www.curseforge.com/minecraft/mc-mods/first-person-model) | [Modrinth](https://modrinth.com/mod/first-person-model)
 
