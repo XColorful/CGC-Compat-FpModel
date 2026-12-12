@@ -39,7 +39,7 @@ public class FirstPersonCompatMixin {
             cancellable = true,
             remap = false)
     private static void cgccfpmodel$shouldRenderVanillaHand(ResourceLocation itemLocation,
-                                                           CallbackInfoReturnable<Boolean> cir) {
+                                                            CallbackInfoReturnable<Boolean> cir) {
         cir.setReturnValue(cgccfpmodel$isConfiguredVanillaHand(itemLocation));
     }
 
