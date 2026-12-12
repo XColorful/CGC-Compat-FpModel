@@ -86,6 +86,7 @@ dependencies {
     annotationProcessor "${mixin_annotation}"
 
     compileOnly fg.deobf("${customgun_maven}")
+    compileOnly fg.deobf("${firstperson_maven}")
 }
 
 tasks.named('jar', Jar).configure {
