@@ -79,6 +79,7 @@ dependencies {
     implementation project(":core")
 
     implementation "${customgun_maven}"
+    implementation "${firstperson_maven}"
 }
 
 tasks.named('jar', Jar).configure {
