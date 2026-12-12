@@ -5,7 +5,7 @@ import dev.xcolorful.customgun.client.compat.firstperson.FirstPersonCompat;
 import dev.tr7zw.firstperson.FirstPersonModelCore;
 import dev.tr7zw.firstperson.versionless.config.FirstPersonSettings;
 import dev.tr7zw.firstperson.versionless.config.VanillaHands;
-import net.minecraft.resources.ResourceLocation;
+import net.minecraft.resources.Identifier;
 import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.injection.At;
 import org.spongepowered.asm.mixin.injection.Inject;
@@ -38,12 +38,12 @@ public class FirstPersonCompatMixin {
     @Inject(method = "shouldRenderVanillaHand", at = @At("HEAD"),
             cancellable = true,
             remap = false)
-    private static void cgccfpmodel$shouldRenderVanillaHand(ResourceLocation itemLocation,
+    private static void cgccfpmodel$shouldRenderVanillaHand(Identifier itemLocation,
                                                             CallbackInfoReturnable<Boolean> cir) {
         cir.setReturnValue(cgccfpmodel$isConfiguredVanillaHand(itemLocation));
     }
 
-    private static boolean cgccfpmodel$isConfiguredVanillaHand(@Nullable ResourceLocation itemLocation) {
+    private static boolean cgccfpmodel$isConfiguredVanillaHand(@Nullable Identifier itemLocation) {
         if (itemLocation == null) return false;
 
         FirstPersonModelCore firstPersonModel = FirstPersonModelCore.instance;
